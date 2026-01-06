@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AlgoView</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>AlgoView</h2>
+
+    <div class="nav-item" onclick="showHome()">Home</div>
+
+    <div class="nav-title">Sorting</div>
+    <div class="nav-item" onclick="loadAlgorithm('bubble')">Bubble Sort</div>
+    <div class="nav-item" onclick="loadAlgorithm('insertion')">Insertion Sort</div>
+  </aside>
+
+  <!-- Main -->
+  <main class="content">
+
+    <!-- HOME -->
+    <section id="home" class="hidden">
+      <div class="panel">
+        <h1>Algorithm Visualizer</h1>
+        <p>
+          AlgoView helps you understand algorithms through
+          clear explanations and step-by-step visual execution.
+        </p>
+        <p>
+          Select an algorithm from the menu to begin.
+        </p>
+      </div>
+    </section>
+
+    <!-- ALGORITHM -->
+    <section id="algorithm" class="hidden">
+
+      <header class="algo-header">
+        <h1 id="algoName"></h1>
+        <p id="algoDesc"></p>
+      </header>
+
+      <section class="details">
+        <div class="panel">
+          <h3>Pseudocode</h3>
+          <pre id="pseudo"></pre>
+        </div>
+
+        <div class="panel">
+          <h3>Static Example</h3>
+          <p id="staticExample"></p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Dynamic Visualization</h3>
+
+        <div class="form-group">
+          <label>Input Array</label>
+          <input id="inputArray" placeholder="e.g. 5, 1, 4, 2">
+        </div>
+
+        <div id="array" class="array"></div>
+
+        <div id="stepText" class="step-text">
+          Click Start to begin.
+        </div>
+
+        <div class="controls">
+          <button onclick="start()">Start</button>
+          <button class="secondary" onclick="prevStep()">Prev</button>
+          <button class="secondary" onclick="nextStep()">Next</button>
+          <button class="secondary" onclick="reset()">Reset</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div>AlgoView • Learning Algorithms Visually</div>
+        <div class="quote">
+          “Understanding comes from seeing the process, not memorizing the result.”
+        </div>
+      </footer>
+
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
